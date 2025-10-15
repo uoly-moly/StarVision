@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+body {
+  @apply bg-[#0a0e27] text-gray-200 font-sans;
+}
+
+.loader {
+  border-top-color: transparent;
+  border-right-color: transparent;
+}
+
+/* NEW UNIVERSAL RULE for all AI-generated content.
+  This targets any top-level element returned by the AI 
+  and forces it to match your site's theme.
+*/
+.ai-generated-content > * {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
